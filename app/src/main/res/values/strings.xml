@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description">Shows a small button next to the volume panel to switch media between the phone speaker and your headphones. It only reacts to volume changes and does not read your screen or keystrokes.</string>
+</resources>
